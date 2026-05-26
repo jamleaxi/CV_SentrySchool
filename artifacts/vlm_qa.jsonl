@@ -1,0 +1,3 @@
+{"timestamp": 1779779478.9385362, "question": "how many persons currently out?", "answer": "I can answer from LVM state. Try: 'How many bags entered but did not leave?' or 'Is there loitering in the restricted zone?'."}
+{"timestamp": 1779779490.8393204, "question": "How many bags entered but did not leave?", "answer": "Bags in minus bags out: 0."}
+{"timestamp": 1779779498.201574, "question": "Is there loitering in the restricted zone?", "answer": "No active loitering detected."}

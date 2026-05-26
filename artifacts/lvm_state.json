@@ -1,0 +1,71 @@
+{
+  "timestamp": 1779779747.6145275,
+  "frame_size": {
+    "width": 640,
+    "height": 480
+  },
+  "counts": {
+    "people_in": 29,
+    "people_out": 22,
+    "bags_in": 0,
+    "bags_out": 0,
+    "bags_delta": 0
+  },
+  "current": {
+    "people": 0,
+    "bags": 0
+  },
+  "line": {
+    "y": 264,
+    "direction_in": "top_to_bottom"
+  },
+  "restricted_zone": {
+    "x1": 32,
+    "y1": 24,
+    "x2": 288,
+    "y2": 216
+  },
+  "loitering": {
+    "threshold_sec": 30,
+    "active": []
+  },
+  "vehicles": [],
+  "classification": {
+    "top1": {
+      "class": "refrigerator",
+      "conf": 0.18717831373214722
+    },
+    "topk": [
+      {
+        "class": "refrigerator",
+        "conf": 0.18717831373214722
+      },
+      {
+        "class": "pole",
+        "conf": 0.11564033478498459
+      },
+      {
+        "class": "ballpoint",
+        "conf": 0.06976741552352905
+      },
+      {
+        "class": "bow",
+        "conf": 0.04740550369024277
+      },
+      {
+        "class": "wall_clock",
+        "conf": 0.041538629680871964
+      }
+    ]
+  },
+  "detections": [],
+  "localization": [],
+  "detection_summary": {
+    "total": 0,
+    "by_class": {}
+  },
+  "instance_segmentation": [],
+  "semantic_segmentation": {},
+  "model_path": "yolov8n.pt",
+  "caption": "People in/out: 29/22. Bags in/out: 0/0. Current people: 0."
+}

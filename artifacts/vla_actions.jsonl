@@ -1,0 +1,12 @@
+{"timestamp": "2026-05-26T06:31:14.476850Z", "action": "close_exit_barrier", "details": {}}
+{"timestamp": "2026-05-26T06:31:14.482851Z", "action": "notify_guard", "details": {"message": "Vehicle 186 occupancy dropped from 1 to 0."}}
+{"timestamp": "2026-05-26T06:31:14.491251Z", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}
+{"timestamp": "2026-05-26T06:32:40.206503+00:00", "action": "close_exit_barrier", "details": {}}
+{"timestamp": "2026-05-26T06:32:40.208764+00:00", "action": "notify_guard", "details": {"message": "Vehicle 188 occupancy dropped from 1 to 0."}}
+{"timestamp": "2026-05-26T06:32:40.217104+00:00", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}
+{"timestamp": "2026-05-26T06:33:08.092413+00:00", "action": "close_exit_barrier", "details": {}}
+{"timestamp": "2026-05-26T06:33:08.096482+00:00", "action": "notify_guard", "details": {"message": "Vehicle 729 occupancy dropped from 4 to 0."}}
+{"timestamp": "2026-05-26T06:33:08.103509+00:00", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}
+{"timestamp": "2026-05-26T07:07:19.118649+00:00", "action": "close_exit_barrier", "details": {}}
+{"timestamp": "2026-05-26T07:07:19.130467+00:00", "action": "notify_guard", "details": {"message": "Vehicle 426 occupancy dropped from 2 to 1."}}
+{"timestamp": "2026-05-26T07:07:19.140610+00:00", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}

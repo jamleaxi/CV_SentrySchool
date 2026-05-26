@@ -1,0 +1,417 @@
+{"timestamp": 1779777040.1695976, "type": "person_out", "track_id": 1}
+{"timestamp": 1779777040.7536824, "type": "person_in", "track_id": 1}
+{"timestamp": 1779777040.8164787, "type": "person_out", "track_id": 1}
+{"timestamp": 1779777042.806459, "type": "person_in", "track_id": 1}
+{"timestamp": 1779777043.3331277, "type": "person_out", "track_id": 1}
+{"timestamp": 1779777043.706229, "type": "person_in", "track_id": 1}
+{"timestamp": 1779777043.7704957, "type": "person_out", "track_id": 1}
+{"timestamp": 1779777074.3587732, "type": "vehicle_occupancy_change", "track_id": 186, "from": 0, "to": 1}
+{"timestamp": 1779777074.4207046, "type": "vehicle_occupancy_change", "track_id": 186, "from": 1, "to": 0}
+{"timestamp": 1779777077.682685, "type": "vehicle_occupancy_change", "track_id": 322, "from": 0, "to": 1}
+{"timestamp": 1779777078.833864, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777078.8946092, "type": "person_out", "track_id": 441}
+{"timestamp": 1779777079.203595, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777079.2680793, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777079.3760462, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777079.4380264, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777079.6080906, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777079.7493868, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 2}
+{"timestamp": 1779777079.8173184, "type": "vehicle_occupancy_change", "track_id": 438, "from": 2, "to": 0}
+{"timestamp": 1779777079.8892102, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 2}
+{"timestamp": 1779777079.950353, "type": "vehicle_occupancy_change", "track_id": 438, "from": 2, "to": 0}
+{"timestamp": 1779777080.0122223, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777080.0750337, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777080.1361718, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777080.1958568, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777080.2588992, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777080.3209493, "type": "person_in", "track_id": 441}
+{"timestamp": 1779777080.5213284, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777080.9883623, "type": "vehicle_occupancy_change", "track_id": 438, "from": 0, "to": 1}
+{"timestamp": 1779777081.0942516, "type": "vehicle_occupancy_change", "track_id": 438, "from": 1, "to": 0}
+{"timestamp": 1779777157.3305352, "type": "vehicle_occupancy_change", "track_id": 124, "from": 1, "to": 0}
+{"timestamp": 1779777158.6679187, "type": "vehicle_occupancy_change", "track_id": 147, "from": 0, "to": 1}
+{"timestamp": 1779777159.5059574, "type": "vehicle_occupancy_change", "track_id": 147, "from": 1, "to": 0}
+{"timestamp": 1779777159.8478205, "type": "vehicle_occupancy_change", "track_id": 188, "from": 0, "to": 1}
+{"timestamp": 1779777159.8478205, "type": "person_out", "track_id": 140}
+{"timestamp": 1779777160.1586068, "type": "vehicle_occupancy_change", "track_id": 188, "from": 1, "to": 0}
+{"timestamp": 1779777160.2377954, "type": "vehicle_occupancy_change", "track_id": 188, "from": 0, "to": 1}
+{"timestamp": 1779777161.9461567, "type": "vehicle_occupancy_change", "track_id": 188, "from": 1, "to": 0}
+{"timestamp": 1779777163.9756758, "type": "vehicle_occupancy_change", "track_id": 312, "from": 0, "to": 1}
+{"timestamp": 1779777173.9428818, "type": "person_in", "track_id": 344}
+{"timestamp": 1779777173.9428818, "type": "person_in", "track_id": 345}
+{"timestamp": 1779777174.3143966, "type": "person_out", "track_id": 344}
+{"timestamp": 1779777174.375718, "type": "person_in", "track_id": 344}
+{"timestamp": 1779777174.4539495, "type": "person_out", "track_id": 344}
+{"timestamp": 1779777174.5158532, "type": "person_out", "track_id": 345}
+{"timestamp": 1779777178.3564258, "type": "bag_out", "track_id": 432, "class": "handbag"}
+{"timestamp": 1779777178.572367, "type": "person_in", "track_id": 346}
+{"timestamp": 1779777180.4291973, "type": "bag_in", "track_id": 432, "class": "handbag"}
+{"timestamp": 1779777181.2806041, "type": "person_in", "track_id": 408}
+{"timestamp": 1779777181.343987, "type": "person_out", "track_id": 408}
+{"timestamp": 1779777181.7313492, "type": "person_in", "track_id": 408}
+{"timestamp": 1779777182.149633, "type": "person_in", "track_id": 431}
+{"timestamp": 1779777182.7747316, "type": "person_in", "track_id": 395}
+{"timestamp": 1779777182.897163, "type": "person_out", "track_id": 395}
+{"timestamp": 1779777182.962336, "type": "person_in", "track_id": 595}
+{"timestamp": 1779777183.2704206, "type": "person_out", "track_id": 595}
+{"timestamp": 1779777183.53448, "type": "person_in", "track_id": 595}
+{"timestamp": 1779777185.0864968, "type": "person_out", "track_id": 595}
+{"timestamp": 1779777185.4295266, "type": "person_out", "track_id": 431}
+{"timestamp": 1779777185.60132, "type": "person_in", "track_id": 431}
+{"timestamp": 1779777185.804693, "type": "person_in", "track_id": 595}
+{"timestamp": 1779777187.546202, "type": "person_in", "track_id": 707}
+{"timestamp": 1779777187.8578422, "type": "person_out", "track_id": 431}
+{"timestamp": 1779777188.0468488, "type": "vehicle_occupancy_change", "track_id": 729, "from": 4, "to": 0}
+{"timestamp": 1779777188.186835, "type": "person_in", "track_id": 431}
+{"timestamp": 1779777188.436065, "type": "person_in", "track_id": 700}
+{"timestamp": 1779777188.497988, "type": "person_out", "track_id": 700}
+{"timestamp": 1779777188.5582452, "type": "person_in", "track_id": 700}
+{"timestamp": 1779777188.7124808, "type": "person_in", "track_id": 565}
+{"timestamp": 1779777191.1791325, "type": "person_out", "track_id": 772}
+{"timestamp": 1779777191.2724445, "type": "person_out", "track_id": 789}
+{"timestamp": 1779777191.3356037, "type": "person_out", "track_id": 773}
+{"timestamp": 1779777191.396807, "type": "person_out", "track_id": 771}
+{"timestamp": 1779777191.8327572, "type": "person_in", "track_id": 806}
+{"timestamp": 1779777194.993985, "type": "person_out", "track_id": 849}
+{"timestamp": 1779777194.993985, "type": "person_out", "track_id": 850}
+{"timestamp": 1779777195.0531046, "type": "person_out", "track_id": 847}
+{"timestamp": 1779777195.0531046, "type": "person_out", "track_id": 859}
+{"timestamp": 1779777195.1447265, "type": "person_out", "track_id": 845}
+{"timestamp": 1779777195.1447265, "type": "person_out", "track_id": 848}
+{"timestamp": 1779777195.2548645, "type": "person_out", "track_id": 865}
+{"timestamp": 1779777195.2548645, "type": "person_out", "track_id": 866}
+{"timestamp": 1779777195.3954918, "type": "person_out", "track_id": 853}
+{"timestamp": 1779777195.5184338, "type": "person_in", "track_id": 889}
+{"timestamp": 1779777195.5810113, "type": "person_in", "track_id": 859}
+{"timestamp": 1779777195.5810113, "type": "person_out", "track_id": 889}
+{"timestamp": 1779777195.643808, "type": "person_in", "track_id": 845}
+{"timestamp": 1779777195.643808, "type": "person_in", "track_id": 889}
+{"timestamp": 1779777195.9523304, "type": "person_in", "track_id": 848}
+{"timestamp": 1779777196.0633118, "type": "person_in", "track_id": 847}
+{"timestamp": 1779777196.0633118, "type": "person_in", "track_id": 879}
+{"timestamp": 1779777196.140565, "type": "person_in", "track_id": 909}
+{"timestamp": 1779777196.2013485, "type": "person_out", "track_id": 909}
+{"timestamp": 1779777196.3878264, "type": "person_in", "track_id": 849}
+{"timestamp": 1779777196.3878264, "type": "person_in", "track_id": 909}
+{"timestamp": 1779777196.526697, "type": "bag_in", "track_id": 932, "class": "handbag"}
+{"timestamp": 1779777196.6683166, "type": "person_in", "track_id": 865}
+{"timestamp": 1779777196.7941797, "type": "person_in", "track_id": 942}
+{"timestamp": 1779777197.0286934, "type": "person_out", "track_id": 942}
+{"timestamp": 1779777197.1513186, "type": "person_out", "track_id": 865}
+{"timestamp": 1779777198.5430648, "type": "person_in", "track_id": 1015}
+{"timestamp": 1779777198.6844678, "type": "person_out", "track_id": 1017}
+{"timestamp": 1779777200.0842338, "type": "person_in", "track_id": 1017}
+{"timestamp": 1779777201.2516947, "type": "person_in", "track_id": 1070}
+{"timestamp": 1779777201.6435118, "type": "person_out", "track_id": 849}
+{"timestamp": 1779777201.9332852, "type": "person_out", "track_id": 1017}
+{"timestamp": 1779777202.0582163, "type": "person_in", "track_id": 1017}
+{"timestamp": 1779777203.0537632, "type": "person_in", "track_id": 1098}
+{"timestamp": 1779777203.210352, "type": "person_out", "track_id": 1098}
+{"timestamp": 1779777203.3348324, "type": "person_in", "track_id": 1132}
+{"timestamp": 1779777203.4591541, "type": "person_out", "track_id": 1070}
+{"timestamp": 1779777204.5849297, "type": "person_in", "track_id": 1157}
+{"timestamp": 1779777205.407633, "type": "person_out", "track_id": 1180}
+{"timestamp": 1779778566.9446204, "type": "person_out", "track_id": 86}
+{"timestamp": 1779778567.6450047, "type": "person_out", "track_id": 190}
+{"timestamp": 1779778568.1091323, "type": "person_out", "track_id": 201}
+{"timestamp": 1779778575.7764435, "type": "person_out", "track_id": 48}
+{"timestamp": 1779778575.933304, "type": "person_in", "track_id": 201}
+{"timestamp": 1779778577.208894, "type": "person_out", "track_id": 199}
+{"timestamp": 1779778580.1829126, "type": "person_in", "track_id": 187}
+{"timestamp": 1779778580.6200595, "type": "person_out", "track_id": 109}
+{"timestamp": 1779778581.865839, "type": "person_out", "track_id": 349}
+{"timestamp": 1779778582.0204468, "type": "person_in", "track_id": 109}
+{"timestamp": 1779778582.176599, "type": "person_out", "track_id": 109}
+{"timestamp": 1779778582.176599, "type": "person_out", "track_id": 386}
+{"timestamp": 1779778582.4853928, "type": "person_out", "track_id": 388}
+{"timestamp": 1779778582.6884565, "type": "person_in", "track_id": 109}
+{"timestamp": 1779778583.0009856, "type": "person_in", "track_id": 396}
+{"timestamp": 1779778583.4638026, "type": "person_out", "track_id": 405}
+{"timestamp": 1779778584.6558573, "type": "person_out", "track_id": 398}
+{"timestamp": 1779778586.3534987, "type": "person_in", "track_id": 397}
+{"timestamp": 1779778587.1940742, "type": "person_out", "track_id": 418}
+{"timestamp": 1779778587.8308394, "type": "person_in", "track_id": 330}
+{"timestamp": 1779778588.2191017, "type": "person_in", "track_id": 410}
+{"timestamp": 1779778589.2179353, "type": "person_out", "track_id": 437}
+{"timestamp": 1779778589.591144, "type": "person_in", "track_id": 401}
+{"timestamp": 1779778593.4662116, "type": "person_out", "track_id": 111}
+{"timestamp": 1779778595.3819335, "type": "person_in", "track_id": 440}
+{"timestamp": 1779778598.1543777, "type": "person_out", "track_id": 564}
+{"timestamp": 1779778599.2502177, "type": "person_in", "track_id": 565}
+{"timestamp": 1779778600.0251708, "type": "person_in", "track_id": 581}
+{"timestamp": 1779778600.1654744, "type": "person_in", "track_id": 593}
+{"timestamp": 1779778600.7864227, "type": "person_in", "track_id": 605}
+{"timestamp": 1779778601.4547608, "type": "person_in", "track_id": 633}
+{"timestamp": 1779778601.6232972, "type": "person_out", "track_id": 633}
+{"timestamp": 1779778602.260999, "type": "person_out", "track_id": 617}
+{"timestamp": 1779778603.6284695, "type": "person_out", "track_id": 666}
+{"timestamp": 1779778603.7999458, "type": "person_in", "track_id": 633}
+{"timestamp": 1779778605.243759, "type": "person_out", "track_id": 668}
+{"timestamp": 1779778607.247107, "type": "person_in", "track_id": 616}
+{"timestamp": 1779778609.8909197, "type": "person_out", "track_id": 734}
+{"timestamp": 1779778610.0457268, "type": "person_in", "track_id": 734}
+{"timestamp": 1779778611.1988087, "type": "person_out", "track_id": 734}
+{"timestamp": 1779778611.743417, "type": "person_out", "track_id": 796}
+{"timestamp": 1779778612.1021323, "type": "person_in", "track_id": 788}
+{"timestamp": 1779778612.8977582, "type": "person_out", "track_id": 787}
+{"timestamp": 1779778614.3400507, "type": "person_in", "track_id": 679}
+{"timestamp": 1779778614.3400507, "type": "person_in", "track_id": 804}
+{"timestamp": 1779779206.2942724, "type": "person_out", "track_id": 27}
+{"timestamp": 1779779206.6833067, "type": "person_in", "track_id": 26}
+{"timestamp": 1779779208.602429, "type": "person_out", "track_id": 24}
+{"timestamp": 1779779208.602429, "type": "person_in", "track_id": 29}
+{"timestamp": 1779779210.1100235, "type": "person_in", "track_id": 1}
+{"timestamp": 1779779210.4452887, "type": "person_in", "track_id": 76}
+{"timestamp": 1779779210.4452887, "type": "person_out", "track_id": 106}
+{"timestamp": 1779779210.6213741, "type": "person_out", "track_id": 8}
+{"timestamp": 1779779210.9843574, "type": "person_out", "track_id": 80}
+{"timestamp": 1779779211.1439862, "type": "person_out", "track_id": 115}
+{"timestamp": 1779779211.8155, "type": "person_in", "track_id": 6}
+{"timestamp": 1779779212.1480947, "type": "person_out", "track_id": 97}
+{"timestamp": 1779779213.1659253, "type": "person_in", "track_id": 32}
+{"timestamp": 1779779216.2444198, "type": "person_in", "track_id": 61}
+{"timestamp": 1779779217.048715, "type": "person_out", "track_id": 126}
+{"timestamp": 1779779218.573275, "type": "person_in", "track_id": 189}
+{"timestamp": 1779779218.573275, "type": "person_in", "track_id": 190}
+{"timestamp": 1779779219.7665954, "type": "person_out", "track_id": 192}
+{"timestamp": 1779779220.1454182, "type": "person_in", "track_id": 191}
+{"timestamp": 1779779221.6460183, "type": "person_out", "track_id": 249}
+{"timestamp": 1779779222.1094441, "type": "person_in", "track_id": 195}
+{"timestamp": 1779779222.2703187, "type": "person_out", "track_id": 183}
+{"timestamp": 1779779223.8864198, "type": "person_in", "track_id": 127}
+{"timestamp": 1779779224.0426228, "type": "person_in", "track_id": 241}
+{"timestamp": 1779779224.0426228, "type": "person_out", "track_id": 274}
+{"timestamp": 1779779224.2049522, "type": "person_out", "track_id": 229}
+{"timestamp": 1779779224.6562634, "type": "person_out", "track_id": 244}
+{"timestamp": 1779779225.4654171, "type": "person_in", "track_id": 206}
+{"timestamp": 1779779225.776741, "type": "person_out", "track_id": 251}
+{"timestamp": 1779779226.6975548, "type": "person_in", "track_id": 201}
+{"timestamp": 1779779229.824483, "type": "person_in", "track_id": 234}
+{"timestamp": 1779779230.6940758, "type": "person_out", "track_id": 298}
+{"timestamp": 1779779232.2087016, "type": "person_in", "track_id": 366}
+{"timestamp": 1779779232.2087016, "type": "person_in", "track_id": 368}
+{"timestamp": 1779779233.5614598, "type": "person_out", "track_id": 372}
+{"timestamp": 1779779238.0196097, "type": "vehicle_occupancy_change", "track_id": 426, "from": 2, "to": 1}
+{"timestamp": 1779779238.40167, "type": "vehicle_occupancy_change", "track_id": 426, "from": 1, "to": 2}
+{"timestamp": 1779779238.7616177, "type": "vehicle_occupancy_change", "track_id": 426, "from": 2, "to": 1}
+{"timestamp": 1779779238.882992, "type": "vehicle_occupancy_change", "track_id": 426, "from": 1, "to": 2}
+{"timestamp": 1779779239.0037196, "type": "vehicle_occupancy_change", "track_id": 426, "from": 2, "to": 1}
+{"timestamp": 1779779239.3248794, "type": "vehicle_occupancy_change", "track_id": 426, "from": 1, "to": 2}
+{"timestamp": 1779779240.1029122, "type": "vehicle_occupancy_change", "track_id": 426, "from": 2, "to": 1}
+{"timestamp": 1779779240.550939, "type": "vehicle_occupancy_change", "track_id": 426, "from": 1, "to": 2}
+{"timestamp": 1779779241.3741298, "type": "person_in", "track_id": 436}
+{"timestamp": 1779779241.88374, "type": "person_out", "track_id": 480}
+{"timestamp": 1779779242.0503855, "type": "person_in", "track_id": 480}
+{"timestamp": 1779779242.5361445, "type": "person_out", "track_id": 480}
+{"timestamp": 1779779243.2737567, "type": "person_out", "track_id": 461}
+{"timestamp": 1779779243.2737567, "type": "person_in", "track_id": 468}
+{"timestamp": 1779779244.7801042, "type": "person_in", "track_id": 460}
+{"timestamp": 1779779245.0932415, "type": "person_in", "track_id": 496}
+{"timestamp": 1779779245.0932415, "type": "person_out", "track_id": 480}
+{"timestamp": 1779779245.2677333, "type": "person_out", "track_id": 478}
+{"timestamp": 1779779245.572739, "type": "person_out", "track_id": 499}
+{"timestamp": 1779779245.7368717, "type": "person_out", "track_id": 522}
+{"timestamp": 1779779246.5842447, "type": "person_in", "track_id": 465}
+{"timestamp": 1779779246.9039166, "type": "person_out", "track_id": 518}
+{"timestamp": 1779779248.343107, "type": "person_in", "track_id": 463}
+{"timestamp": 1779779250.7962465, "type": "person_in", "track_id": 487}
+{"timestamp": 1779779251.6207058, "type": "person_out", "track_id": 548}
+{"timestamp": 1779779252.6807697, "type": "person_out", "track_id": 541}
+{"timestamp": 1779779253.0226495, "type": "person_in", "track_id": 541}
+{"timestamp": 1779779253.2075038, "type": "person_in", "track_id": 480}
+{"timestamp": 1779779253.4144282, "type": "person_in", "track_id": 624}
+{"timestamp": 1779779253.4144282, "type": "person_in", "track_id": 627}
+{"timestamp": 1779779254.6170208, "type": "person_out", "track_id": 620}
+{"timestamp": 1779779254.9908314, "type": "person_in", "track_id": 628}
+{"timestamp": 1779779256.8317182, "type": "person_in", "track_id": 625}
+{"timestamp": 1779779257.0020695, "type": "person_out", "track_id": 612}
+{"timestamp": 1779779257.3626225, "type": "person_out", "track_id": 697}
+{"timestamp": 1779779258.5580997, "type": "person_in", "track_id": 545}
+{"timestamp": 1779779258.7301376, "type": "person_in", "track_id": 687}
+{"timestamp": 1779779259.092941, "type": "person_out", "track_id": 667}
+{"timestamp": 1779779259.2490218, "type": "person_out", "track_id": 690}
+{"timestamp": 1779779259.2490218, "type": "person_out", "track_id": 713}
+{"timestamp": 1779779260.2759516, "type": "person_in", "track_id": 644}
+{"timestamp": 1779779260.4317029, "type": "person_out", "track_id": 701}
+{"timestamp": 1779779261.455265, "type": "person_in", "track_id": 633}
+{"timestamp": 1779779264.5740266, "type": "person_in", "track_id": 681}
+{"timestamp": 1779779265.317416, "type": "person_out", "track_id": 730}
+{"timestamp": 1779779270.1251338, "type": "person_out", "track_id": 697}
+{"timestamp": 1779779270.6517668, "type": "person_in", "track_id": 823}
+{"timestamp": 1779779270.6517668, "type": "person_out", "track_id": 836}
+{"timestamp": 1779779272.378356, "type": "person_in", "track_id": 834}
+{"timestamp": 1779779272.7365415, "type": "person_out", "track_id": 855}
+{"timestamp": 1779779272.906553, "type": "person_out", "track_id": 825}
+{"timestamp": 1779779274.1670837, "type": "person_out", "track_id": 844}
+{"timestamp": 1779779275.2094524, "type": "person_in", "track_id": 802}
+{"timestamp": 1779779415.8291879, "type": "person_out", "track_id": 2}
+{"timestamp": 1779779417.0525882, "type": "person_in", "track_id": 47}
+{"timestamp": 1779779417.0525882, "type": "person_in", "track_id": 48}
+{"timestamp": 1779779418.3370924, "type": "person_out", "track_id": 55}
+{"timestamp": 1779779418.705096, "type": "person_in", "track_id": 52}
+{"timestamp": 1779779420.5209687, "type": "person_in", "track_id": 54}
+{"timestamp": 1779779420.5209687, "type": "person_out", "track_id": 65}
+{"timestamp": 1779779420.7554095, "type": "person_out", "track_id": 4}
+{"timestamp": 1779779422.2390172, "type": "person_in", "track_id": 8}
+{"timestamp": 1779779422.4066973, "type": "person_in", "track_id": 93}
+{"timestamp": 1779779422.5873415, "type": "person_out", "track_id": 78}
+{"timestamp": 1779779423.0070217, "type": "person_out", "track_id": 100}
+{"timestamp": 1779779423.869461, "type": "person_in", "track_id": 57}
+{"timestamp": 1779779424.199332, "type": "person_out", "track_id": 112}
+{"timestamp": 1779779425.2018113, "type": "person_in", "track_id": 59}
+{"timestamp": 1779779428.2907922, "type": "person_in", "track_id": 86}
+{"timestamp": 1779779429.0870962, "type": "person_out", "track_id": 143}
+{"timestamp": 1779779430.5795157, "type": "person_in", "track_id": 197}
+{"timestamp": 1779779430.758696, "type": "person_in", "track_id": 198}
+{"timestamp": 1779779431.9247935, "type": "person_out", "track_id": 200}
+{"timestamp": 1779779432.2785375, "type": "person_in", "track_id": 204}
+{"timestamp": 1779779433.1046607, "type": "person_out", "track_id": 217}
+{"timestamp": 1779779434.2205482, "type": "person_in", "track_id": 199}
+{"timestamp": 1779779434.2205482, "type": "person_out", "track_id": 193}
+{"timestamp": 1779779434.3815167, "type": "person_out", "track_id": 217}
+{"timestamp": 1779779435.7978168, "type": "person_in", "track_id": 145}
+{"timestamp": 1779779436.1717443, "type": "person_in", "track_id": 253}
+{"timestamp": 1779779436.3358843, "type": "person_out", "track_id": 239}
+{"timestamp": 1779779436.6967437, "type": "person_out", "track_id": 254}
+{"timestamp": 1779779437.5617635, "type": "person_in", "track_id": 215}
+{"timestamp": 1779779437.8941097, "type": "person_out", "track_id": 260}
+{"timestamp": 1779779438.711935, "type": "person_in", "track_id": 209}
+{"timestamp": 1779779441.9658084, "type": "person_in", "track_id": 240}
+{"timestamp": 1779779442.626835, "type": "person_out", "track_id": 307}
+{"timestamp": 1779779443.4446259, "type": "person_out", "track_id": 292}
+{"timestamp": 1779779443.5861251, "type": "person_in", "track_id": 292}
+{"timestamp": 1779779444.033799, "type": "person_in", "track_id": 217}
+{"timestamp": 1779779444.1984377, "type": "person_in", "track_id": 372}
+{"timestamp": 1779779444.4146955, "type": "person_in", "track_id": 373}
+{"timestamp": 1779779446.4355457, "type": "person_out", "track_id": 374}
+{"timestamp": 1779779447.8600187, "type": "person_in", "track_id": 379}
+{"timestamp": 1779779448.005963, "type": "person_out", "track_id": 409}
+{"timestamp": 1779779449.5684412, "type": "person_in", "track_id": 255}
+{"timestamp": 1779779449.718538, "type": "person_in", "track_id": 419}
+{"timestamp": 1779779449.8685608, "type": "person_out", "track_id": 413}
+{"timestamp": 1779779449.8685608, "type": "person_out", "track_id": 462}
+{"timestamp": 1779779450.169297, "type": "person_out", "track_id": 425}
+{"timestamp": 1779779451.161515, "type": "person_in", "track_id": 308}
+{"timestamp": 1779779451.4931076, "type": "person_out", "track_id": 445}
+{"timestamp": 1779779452.6416173, "type": "person_in", "track_id": 414}
+{"timestamp": 1779779455.534549, "type": "person_in", "track_id": 420}
+{"timestamp": 1779779456.1943989, "type": "person_out", "track_id": 478}
+{"timestamp": 1779779457.9706864, "type": "person_in", "track_id": 537}
+{"timestamp": 1779779457.9706864, "type": "person_in", "track_id": 538}
+{"timestamp": 1779779459.072657, "type": "person_out", "track_id": 540}
+{"timestamp": 1779779459.4049742, "type": "person_in", "track_id": 543}
+{"timestamp": 1779779461.534804, "type": "person_in", "track_id": 544}
+{"timestamp": 1779779461.534804, "type": "person_out", "track_id": 567}
+{"timestamp": 1779779463.1152158, "type": "person_in", "track_id": 482}
+{"timestamp": 1779779463.4396274, "type": "person_in", "track_id": 600}
+{"timestamp": 1779779463.4396274, "type": "person_out", "track_id": 626}
+{"timestamp": 1779779463.604462, "type": "person_out", "track_id": 589}
+{"timestamp": 1779779463.897127, "type": "person_out", "track_id": 602}
+{"timestamp": 1779779464.7932887, "type": "person_in", "track_id": 553}
+{"timestamp": 1779779465.1056235, "type": "person_out", "track_id": 605}
+{"timestamp": 1779779466.0290856, "type": "person_in", "track_id": 547}
+{"timestamp": 1779779469.1509972, "type": "person_in", "track_id": 595}
+{"timestamp": 1779779470.0182, "type": "person_out", "track_id": 643}
+{"timestamp": 1779779471.550901, "type": "person_in", "track_id": 702}
+{"timestamp": 1779779471.7395525, "type": "person_in", "track_id": 703}
+{"timestamp": 1779779472.8500173, "type": "person_out", "track_id": 699}
+{"timestamp": 1779779473.20847, "type": "person_in", "track_id": 701}
+{"timestamp": 1779779475.1402857, "type": "person_in", "track_id": 706}
+{"timestamp": 1779779475.3272662, "type": "person_out", "track_id": 693}
+{"timestamp": 1779779476.787131, "type": "person_in", "track_id": 646}
+{"timestamp": 1779779476.9577343, "type": "person_in", "track_id": 751}
+{"timestamp": 1779779477.2842684, "type": "person_out", "track_id": 742}
+{"timestamp": 1779779477.613089, "type": "person_out", "track_id": 755}
+{"timestamp": 1779779478.438057, "type": "person_in", "track_id": 713}
+{"timestamp": 1779779478.7670355, "type": "person_out", "track_id": 758}
+{"timestamp": 1779779479.6566837, "type": "person_in", "track_id": 711}
+{"timestamp": 1779779482.8175323, "type": "person_in", "track_id": 749}
+{"timestamp": 1779779483.6910324, "type": "person_out", "track_id": 794}
+{"timestamp": 1779779485.1215813, "type": "person_in", "track_id": 856}
+{"timestamp": 1779779485.2945564, "type": "person_in", "track_id": 855}
+{"timestamp": 1779779486.5575883, "type": "person_out", "track_id": 860}
+{"timestamp": 1779779486.7914739, "type": "person_in", "track_id": 857}
+{"timestamp": 1779779488.5830634, "type": "person_out", "track_id": 875}
+{"timestamp": 1779779488.7709875, "type": "person_in", "track_id": 864}
+{"timestamp": 1779779488.926647, "type": "person_out", "track_id": 850}
+{"timestamp": 1779779490.3574908, "type": "person_in", "track_id": 797}
+{"timestamp": 1779779490.6846693, "type": "person_in", "track_id": 907}
+{"timestamp": 1779779490.841427, "type": "person_out", "track_id": 893}
+{"timestamp": 1779779490.841427, "type": "person_in", "track_id": 941}
+{"timestamp": 1779779491.1668158, "type": "person_out", "track_id": 911}
+{"timestamp": 1779779491.1668158, "type": "person_out", "track_id": 941}
+{"timestamp": 1779779492.1809914, "type": "person_in", "track_id": 868}
+{"timestamp": 1779779492.3683002, "type": "person_out", "track_id": 927}
+{"timestamp": 1779779493.5349803, "type": "person_in", "track_id": 867}
+{"timestamp": 1779779495.4269085, "type": "person_out", "track_id": 947}
+{"timestamp": 1779779495.5817382, "type": "person_in", "track_id": 947}
+{"timestamp": 1779779496.5458083, "type": "person_in", "track_id": 904}
+{"timestamp": 1779779497.1416059, "type": "person_out", "track_id": 953}
+{"timestamp": 1779779498.0317585, "type": "person_out", "track_id": 947}
+{"timestamp": 1779779498.205301, "type": "person_in", "track_id": 947}
+{"timestamp": 1779779498.669424, "type": "person_out", "track_id": 1009}
+{"timestamp": 1779779498.669424, "type": "person_in", "track_id": 875}
+{"timestamp": 1779779498.8428247, "type": "person_in", "track_id": 1010}
+{"timestamp": 1779779498.8428247, "type": "person_in", "track_id": 1015}
+{"timestamp": 1779779500.0757265, "type": "person_out", "track_id": 1007}
+{"timestamp": 1779779500.448443, "type": "person_in", "track_id": 1013}
+{"timestamp": 1779779502.347423, "type": "person_in", "track_id": 1012}
+{"timestamp": 1779779502.6892471, "type": "person_out", "track_id": 1004}
+{"timestamp": 1779779503.978562, "type": "person_in", "track_id": 955}
+{"timestamp": 1779779504.31937, "type": "person_in", "track_id": 1031}
+{"timestamp": 1779779504.31937, "type": "person_out", "track_id": 1101}
+{"timestamp": 1779779504.31937, "type": "person_out", "track_id": 1081}
+{"timestamp": 1779779504.5230222, "type": "person_out", "track_id": 1058}
+{"timestamp": 1779779504.8671002, "type": "person_out", "track_id": 1088}
+{"timestamp": 1779779505.7068334, "type": "person_in", "track_id": 1033}
+{"timestamp": 1779779676.4184856, "type": "person_in", "track_id": 25}
+{"timestamp": 1779779676.6056266, "type": "person_in", "track_id": 58}
+{"timestamp": 1779779676.6056266, "type": "person_in", "track_id": 59}
+{"timestamp": 1779779676.6056266, "type": "person_out", "track_id": 65}
+{"timestamp": 1779779677.8373973, "type": "person_out", "track_id": 57}
+{"timestamp": 1779779679.8140492, "type": "person_out", "track_id": 25}
+{"timestamp": 1779779679.9887555, "type": "person_in", "track_id": 25}
+{"timestamp": 1779779680.1501524, "type": "person_in", "track_id": 66}
+{"timestamp": 1779779680.3064725, "type": "person_out", "track_id": 124}
+{"timestamp": 1779779681.8872652, "type": "person_in", "track_id": 63}
+{"timestamp": 1779779682.1899703, "type": "person_in", "track_id": 136}
+{"timestamp": 1779779682.3700604, "type": "person_out", "track_id": 148}
+{"timestamp": 1779779682.5377362, "type": "person_out", "track_id": 25}
+{"timestamp": 1779779682.7244148, "type": "person_out", "track_id": 64}
+{"timestamp": 1779779683.4665627, "type": "person_in", "track_id": 27}
+{"timestamp": 1779779683.8413165, "type": "person_out", "track_id": 159}
+{"timestamp": 1779779684.855141, "type": "person_in", "track_id": 72}
+{"timestamp": 1779779686.641924, "type": "person_out", "track_id": 177}
+{"timestamp": 1779779686.7986338, "type": "person_in", "track_id": 177}
+{"timestamp": 1779779687.8822129, "type": "person_in", "track_id": 113}
+{"timestamp": 1779779688.6190817, "type": "person_out", "track_id": 187}
+{"timestamp": 1779779690.0257978, "type": "person_in", "track_id": 25}
+{"timestamp": 1779779691.3964407, "type": "person_out", "track_id": 235}
+{"timestamp": 1779779691.7734404, "type": "person_in", "track_id": 234}
+{"timestamp": 1779779693.8486824, "type": "person_out", "track_id": 228}
+{"timestamp": 1779779693.8486824, "type": "person_in", "track_id": 239}
+{"timestamp": 1779779695.4544299, "type": "person_in", "track_id": 186}
+{"timestamp": 1779779695.8078878, "type": "person_in", "track_id": 285}
+{"timestamp": 1779779695.9823122, "type": "person_out", "track_id": 280}
+{"timestamp": 1779779696.170751, "type": "person_out", "track_id": 294}
+{"timestamp": 1779779697.2071066, "type": "person_in", "track_id": 248}
+{"timestamp": 1779779697.3728285, "type": "person_out", "track_id": 297}
+{"timestamp": 1779779698.3957534, "type": "person_in", "track_id": 245}
+{"timestamp": 1779779701.490219, "type": "person_in", "track_id": 286}
+{"timestamp": 1779779702.3261874, "type": "person_out", "track_id": 351}
+{"timestamp": 1779779703.7451262, "type": "person_out", "track_id": 416}
+{"timestamp": 1779779703.7451262, "type": "person_in", "track_id": 317}
+{"timestamp": 1779779703.93731, "type": "person_in", "track_id": 417}
+{"timestamp": 1779779703.93731, "type": "person_in", "track_id": 420}
+{"timestamp": 1779779705.2190528, "type": "person_out", "track_id": 419}
+{"timestamp": 1779779705.566268, "type": "person_in", "track_id": 418}
+{"timestamp": 1779779707.49444, "type": "person_in", "track_id": 423}
+{"timestamp": 1779779707.49444, "type": "person_out", "track_id": 409}
+{"timestamp": 1779779709.414879, "type": "person_in", "track_id": 353}
+{"timestamp": 1779779709.414879, "type": "person_out", "track_id": 456}
+{"timestamp": 1779779709.414879, "type": "person_in", "track_id": 475}
+{"timestamp": 1779779718.7815886, "type": "person_out", "track_id": 552}
+{"timestamp": 1779779718.9535449, "type": "person_in", "track_id": 538}
+{"timestamp": 1779779721.1352222, "type": "person_in", "track_id": 558}
+{"timestamp": 1779779721.1352222, "type": "person_out", "track_id": 561}
+{"timestamp": 1779779722.8327584, "type": "person_in", "track_id": 555}
