@@ -1,18 +1,18 @@
 {
-  "timestamp": 1779779747.6145275,
+  "timestamp": 1779973696.562976,
   "frame_size": {
     "width": 640,
     "height": 480
   },
   "counts": {
-    "people_in": 29,
-    "people_out": 22,
+    "people_in": 98,
+    "people_out": 107,
     "bags_in": 0,
     "bags_out": 0,
     "bags_delta": 0
   },
   "current": {
-    "people": 0,
+    "people": 1,
     "bags": 0
   },
   "line": {
@@ -32,40 +32,111 @@
   "vehicles": [],
   "classification": {
     "top1": {
-      "class": "refrigerator",
-      "conf": 0.18717831373214722
+      "class": "monitor",
+      "conf": 0.4885188937187195
     },
     "topk": [
       {
-        "class": "refrigerator",
-        "conf": 0.18717831373214722
+        "class": "monitor",
+        "conf": 0.4885188937187195
       },
       {
-        "class": "pole",
-        "conf": 0.11564033478498459
+        "class": "home_theater",
+        "conf": 0.11128408461809158
       },
       {
-        "class": "ballpoint",
-        "conf": 0.06976741552352905
+        "class": "screen",
+        "conf": 0.10794152319431305
       },
       {
-        "class": "bow",
-        "conf": 0.04740550369024277
+        "class": "television",
+        "conf": 0.05834053084254265
       },
       {
-        "class": "wall_clock",
-        "conf": 0.041538629680871964
+        "class": "projector",
+        "conf": 0.052594155073165894
       }
     ]
   },
-  "detections": [],
-  "localization": [],
+  "detections": [
+    {
+      "class": "tv",
+      "bbox": [
+        56.59306716918945,
+        27.363910675048828,
+        640.0,
+        450.4718933105469
+      ],
+      "center": [
+        348.2965335845947,
+        238.91790199279785
+      ],
+      "track_id": 2719,
+      "conf": 0.6021243333816528
+    },
+    {
+      "class": "person",
+      "bbox": [
+        3.3433444499969482,
+        34.837615966796875,
+        155.42210388183594,
+        423.73455810546875
+      ],
+      "center": [
+        79.38272416591644,
+        229.2860870361328
+      ],
+      "track_id": 2722,
+      "conf": 0.33866366744041443
+    }
+  ],
+  "localization": [
+    {
+      "class": "tv",
+      "bbox": [
+        56.59306716918945,
+        27.363910675048828,
+        640.0,
+        450.4718933105469
+      ],
+      "conf": 0.6021243333816528,
+      "track_id": 2719
+    },
+    {
+      "class": "person",
+      "bbox": [
+        3.3433444499969482,
+        34.837615966796875,
+        155.42210388183594,
+        423.73455810546875
+      ],
+      "conf": 0.33866366744041443,
+      "track_id": 2722
+    }
+  ],
   "detection_summary": {
-    "total": 0,
-    "by_class": {}
+    "total": 2,
+    "by_class": {
+      "tv": 1,
+      "person": 1
+    }
   },
-  "instance_segmentation": [],
-  "semantic_segmentation": {},
+  "instance_segmentation": [
+    {
+      "class": "tv",
+      "conf": 0.7364962100982666,
+      "bbox": [
+        89.649169921875,
+        26.64306640625,
+        640.0,
+        426.6138916015625
+      ],
+      "area_px": 213558
+    }
+  ],
+  "semantic_segmentation": {
+    "tv": 0.69517578125
+  },
   "model_path": "yolov8n.pt",
-  "caption": "People in/out: 29/22. Bags in/out: 0/0. Current people: 0."
+  "caption": "People in/out: 98/107. Bags in/out: 0/0. Current people: 1."
 }

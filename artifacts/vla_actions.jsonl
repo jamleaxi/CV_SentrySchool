@@ -10,3 +10,6 @@
 {"timestamp": "2026-05-26T07:07:19.118649+00:00", "action": "close_exit_barrier", "details": {}}
 {"timestamp": "2026-05-26T07:07:19.130467+00:00", "action": "notify_guard", "details": {"message": "Vehicle 426 occupancy dropped from 2 to 1."}}
 {"timestamp": "2026-05-26T07:07:19.140610+00:00", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}
+{"timestamp": "2026-05-28T13:04:58.988322+00:00", "action": "close_exit_barrier", "details": {}}
+{"timestamp": "2026-05-28T13:04:58.989314+00:00", "action": "notify_guard", "details": {"message": "Vehicle 1088 occupancy dropped from 4 to 3."}}
+{"timestamp": "2026-05-28T13:04:58.989314+00:00", "action": "record_clip", "details": {"reason": "vehicle_occupancy_drop"}}
